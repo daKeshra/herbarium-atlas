@@ -1,6 +1,34 @@
 <!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Herbarium · African traditional medicine</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f6f4ec;color:#173e33;font:16px/1.55 system-ui}header{background:#123e32;color:#fff9e9}main,header>div{max-width:1150px;margin:auto;padding:28px 5%}header>div{position:relative;overflow:hidden}svg{position:absolute;right:0;top:0;width:29%;height:100%;opacity:.75}h1,h2,h3{font:normal 38px/1.1 Georgia;margin:15px 0}h1{font-size:clamp(38px,6vw,78px);letter-spacing:-2px}h3{font-size:24px}small,label{font:bold 12px system-ui;letter-spacing:1px;text-transform:uppercase}header small{color:#ebc482}nav,.row{display:flex;gap:8px;flex-wrap:wrap}button,input,select{font:inherit;padding:10px 14px;border:1px solid #c1cfc4;background:white;color:inherit;border-radius:8px;max-width:100%}button,select{cursor:pointer}button:hover,.on{background:#185241;color:white}input{flex:1;min-width:180px}section,article{background:#fffefa;border:1px solid #d8ded3;border-radius:16px;padding:22px;margin:18px 0;min-width:0}article{background:#e5ede1}a{color:#16604d}p{overflow-wrap:anywhere}aside{max-height:530px;overflow:auto}aside button{display:block;width:100%;border:0;text-align:left;border-bottom:1px solid #ddd;border-radius:0}aside span{display:block;font-size:13px;opacity:.8}.grid{display:grid;grid-template-columns:35% 1fr;gap:24px;margin-top:18px}.grid article{margin:0}i{display:block;background:#328067;height:7px;border-radius:4px;margin:5px 0 14px}.bar{display:grid;grid-template-columns:1fr auto;gap:10px;overflow-wrap:anywhere}footer{font-size:14px;color:#486259}summary{cursor:pointer}details{padding:12px 0} @media(max-width:700px){.grid{display:block}aside{max-height:225px;margin-bottom:14px}svg{opacity:.2}section,article{padding:14px}header>div{padding-top:35px}}
+
+/* identity */
+
+body{display:grid;grid-template-columns:272px minmax(0,1fr);color:#361d39;background:#faf5f3}
+header{background:#421a40;color:#ffede2}
+header>div{position:sticky;top:0;padding:36px 24px;min-height:100vh;font-size:14px;color:#e6bfdb}
+header small{color:#ffbb89}header svg{position:absolute;top:auto;bottom:-22px;left:4%;width:92%;height:26vh;opacity:1}
+h1{color:#fff4e1;font:italic 48px/1 Georgia;letter-spacing:-2.5px}
+nav{display:grid;margin:36px 0 24px;counter-reset:item}
+nav button{background:none;border:none;color:#fff;text-align:left;padding:12px;counter-increment:item}
+nav button:before{content:counter(item,decimal-leading-zero);font:12px monospace;margin-right:15px;opacity:.75}
+nav .on,nav button:hover{background:#ffc59b;color:#41163b;font-weight:bold}
+#stats{white-space:pre-line;font:14px/1.8 system-ui}
+main{padding:36px 4%;width:100%;max-width:1400px}
+section{padding:0;background:none;border:0;margin:0 0 28px}
+section:before{content:'Research atlas';display:block;font:bold 13px monospace;text-transform:uppercase;color:#963855;letter-spacing:2px;margin-bottom:22px}
+h2{font-style:italic;font-size:clamp(32px,3.8vw,60px);letter-spacing:-1.5px;overflow-wrap:anywhere}
+input,select,button{border-color:#ddcdd6;color:#421a40}
+.row{gap:12px}.row input{padding:14px 18px}
+.grid{gap:28px;grid-template-columns:34% minmax(0,1fr)}
+article{background:#f0e3ef;border:0;border-top:5px solid #9a467b;padding:clamp(18px,2.5vw,40px);border-radius:0 0 28px 0}
+article b,small,a{color:#81345d}article p{margin:5px 0 20px}
+aside{max-height:65vh}aside button{background:none;border-color:#decfd7;font-size:15px;padding:13px 10px}
+button:hover,.on{background:#732956;color:white}i{background:#ab4563}footer,#count{color:#70536a;font-size:14px}
+@media(max-height:740px){header svg{display:none}}
+@media(max-width:980px){body{display:block}header>div{min-height:auto;padding:20px}header svg{height:120px;width:120px;top:6px;left:auto;right:8px}nav{display:flex;gap:4px;margin:18px 0 0}nav button{padding:8px}nav button:before,#stats{display:none}main{padding-top:22px}}
+@media(max-width:700px){aside{max-height:190px}.grid article{margin-top:16px}header svg{width:75px}h1{font-size:41px}.row input{flex-basis:100%}.row select{flex:1;min-width:0}}
+
 </style>
-<header><div><svg viewBox="0 0 250 230" aria-hidden="true"><defs><g id="leaf"><path d="M0 0 Q-44 -55 0 -97 Q45 -45 0 0" fill="#82a981" stroke="#ccdaa1"/><path d="M0 0V-90 M0 -25L-17 -53M0 -43L15 -65" fill="none" stroke="#e4e3ae"/></g></defs><path d="M55 246Q137 146 148 41" stroke="#ddb87e" fill="none" stroke-width="3"/><use href="#leaf" transform="translate(126 121) rotate(-42)"/><use href="#leaf" transform="translate(124 127) rotate(64)"/><use href="#leaf" transform="translate(93 185) rotate(-52)"/><use href="#leaf" transform="translate(90 192) rotate(80)"/><use href="#leaf" transform="translate(139 76) rotate(25) scale(.76)"/></svg><small>Damilare Keshinro　 /　 Research atlas 01</small><h1>Herbarium</h1>African traditional medicine · West African focus<p id=stats></p></div></header>
-<main><nav id=tabs></nav><section id=view></section><footer>Research use only. Chemical composition and traditional names cannot establish safe use, dosage or clinical benefit. Names and spellings follow the source records.</footer></main><script src=data.js></script><script src=app.js></script></html>
+<header><div><svg viewBox="0 0 250 230" aria-hidden="true"><defs><g id="leaf"><path d="M0 0 Q-44 -55 0 -97 Q45 -45 0 0" fill="#fb9566" stroke="#ffdda5"/><path d="M0 0V-90 M0 -25L-17 -53M0 -43L15 -65" fill="none" stroke="#592546"/></g></defs><path d="M55 246Q137 146 148 41" stroke="#ddb87e" fill="none" stroke-width="3"/><use href="#leaf" transform="translate(126 121) rotate(-42)"/><use href="#leaf" transform="translate(124 127) rotate(64)"/><use href="#leaf" transform="translate(93 185) rotate(-52)"/><use href="#leaf" transform="translate(90 192) rotate(80)"/><use href="#leaf" transform="translate(139 76) rotate(25) scale(.76)"/></svg><small>Damilare Keshinro</small><h1>Herbarium</h1>African traditional medicine<br>West African focus<nav id=tabs></nav><p id=stats></p></div></header>
+<main><section id=view></section><footer>Research use only. Chemical composition and traditional names cannot establish safe use, dosage or clinical benefit. Names and spellings follow the source records.</footer></main><script src=data.js></script><script src=app.js></script></html>
